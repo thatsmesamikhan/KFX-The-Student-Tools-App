@@ -1,4 +1,7 @@
 {
   "name": "KFX",
-  "displayName": "KFX"
+  "displayName": "KFX",
+  "react-native-google-mobile-ads": {
+    "android_app_id": "ca-app-pub-3986471362028968~2272314811"
+  }
 }

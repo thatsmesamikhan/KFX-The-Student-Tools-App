@@ -1,0 +1,4 @@
+export const ADS = {
+    BANNER_ADD: 'ca-app-pub-3940256099942544/9214589741',
+    INTERSTITIAL: 'ca-app-pub-3940256099942544/1033173712'
+}
